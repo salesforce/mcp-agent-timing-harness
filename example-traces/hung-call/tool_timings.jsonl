@@ -1,0 +1,5 @@
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_hung-call_0_0", "ts": 1700000006.086}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_hung-call_0_0", "ts": 1700000006.136}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__hang", "tool_use_id": "toolu_hung-call_1_0", "ts": 1700000013.937}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_hung-call_2_0", "ts": 1700000141.723}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_hung-call_2_0", "ts": 1700000141.773}

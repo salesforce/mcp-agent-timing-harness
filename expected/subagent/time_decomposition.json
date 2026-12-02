@@ -1,0 +1,105 @@
+{
+  "run": "subagent",
+  "status": "ok",
+  "skip_reason": null,
+  "flags": {
+    "subagent_present": true,
+    "subagent_events": 1,
+    "unpaired_pre": 0,
+    "unpaired_post": 0,
+    "failed_or_hung_mcp": 0,
+    "hung_mcp": 0,
+    "local_unpaired": 0,
+    "is_error_results": 0,
+    "is_error_harness_induced": 0,
+    "is_error_server": 0,
+    "is_error_local_other": 0,
+    "low_coverage": false,
+    "client_version": "0.0.0-synthetic",
+    "model_id": "fake-model",
+    "terminal_reason": "completed"
+  },
+  "e2e_sec": 31.0,
+  "buckets_sec": {
+    "model_only": 17.507,
+    "concurrent": 0.0,
+    "mcp_only": 0.15,
+    "local_only": 4.06,
+    "unattributed": 9.283
+  },
+  "buckets_pct": {
+    "model_only": 56.47,
+    "concurrent": 0.0,
+    "mcp_only": 0.48,
+    "local_only": 13.1,
+    "unattributed": 29.95
+  },
+  "bucket_sum_sec": 31.0,
+  "work": {
+    "duration_api_sec": 26.168,
+    "model_union_sec": 17.507,
+    "startup_sec": 8.661,
+    "mcp_sum_sec": 0.15,
+    "mcp_union_sec": 0.15,
+    "local_union_sec": 4.06,
+    "model_mcp_intersection_sec": 0.0,
+    "mcp_calls": 2,
+    "dispatch_gap_sec": 0.1,
+    "dispatch_gaps_nonzero": 2,
+    "dispatch_allowance_sec": 0.1,
+    "unexplained_sec": 9.183
+  },
+  "mcp_interval_sources": {
+    "hook": 2,
+    "hook_pre+stream": 0,
+    "stream": 0,
+    "hung": 0
+  },
+  "turns": [
+    {
+      "message_id": "msg_subagent_002",
+      "start": 8.661,
+      "end": 8.861,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_subagent_0_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_subagent_006",
+      "start": 8.971,
+      "end": 14.018,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_subagent_1_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_subagent_012",
+      "start": 18.078,
+      "end": 26.022,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_subagent_2_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_subagent_017",
+      "start": 26.182,
+      "end": 30.498,
+      "blocks": 1,
+      "tool_use_ids": [],
+      "streaming_overlap_sec": 0.0
+    }
+  ],
+  "coverage": 0.7005,
+  "coverage_adjusted": 0.7038,
+  "decomposable": false,
+  "eligible": false,
+  "ineligible_reasons": [
+    "subagent_present"
+  ]
+}

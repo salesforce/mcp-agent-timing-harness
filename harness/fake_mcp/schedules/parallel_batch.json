@@ -1,0 +1,7 @@
+{"steps": [
+  {"at_ms": 0,   "calls": [{"tool": "slow", "args": {"latency_ms": 500}}]},
+  {"at_ms": 800, "calls": [{"tool": "slow", "args": {"latency_ms": 400}},
+                           {"tool": "slow", "args": {"latency_ms": 400}},
+                           {"tool": "slow", "args": {"latency_ms": 400}}]},
+  {"at_ms": 2500, "calls": [{"tool": "blob", "args": {"bytes": 30000}}, {"tool": "fail"}]}
+]}

@@ -1,0 +1,4 @@
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_subagent_0_0", "ts": 1700000008.911}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_subagent_0_0", "ts": 1700000008.961}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__payload", "tool_use_id": "toolu_subagent_2_0", "ts": 1700000026.072}
+{"in_bytes": null, "is_error": null, "out_bytes": 4096, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__payload", "tool_use_id": "toolu_subagent_2_0", "ts": 1700000026.172}

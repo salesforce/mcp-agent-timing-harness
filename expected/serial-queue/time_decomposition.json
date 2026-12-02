@@ -1,0 +1,106 @@
+{
+  "run": "serial-queue",
+  "status": "ok",
+  "skip_reason": null,
+  "flags": {
+    "subagent_present": false,
+    "subagent_events": 0,
+    "unpaired_pre": 0,
+    "unpaired_post": 0,
+    "failed_or_hung_mcp": 0,
+    "hung_mcp": 0,
+    "local_unpaired": 0,
+    "is_error_results": 1,
+    "is_error_harness_induced": 0,
+    "is_error_server": 1,
+    "is_error_local_other": 0,
+    "low_coverage": false,
+    "client_version": "0.0.0-synthetic",
+    "model_id": "fake-model",
+    "terminal_reason": "completed"
+  },
+  "e2e_sec": 30.0,
+  "buckets_sec": {
+    "model_only": 21.067,
+    "concurrent": 0.0,
+    "mcp_only": 1.9,
+    "local_only": 0.0,
+    "unattributed": 7.033
+  },
+  "buckets_pct": {
+    "model_only": 70.22,
+    "concurrent": 0.0,
+    "mcp_only": 6.33,
+    "local_only": 0.0,
+    "unattributed": 23.44
+  },
+  "bucket_sum_sec": 30.0,
+  "work": {
+    "duration_api_sec": 27.677,
+    "model_union_sec": 21.067,
+    "startup_sec": 6.61,
+    "mcp_sum_sec": 3.2,
+    "mcp_union_sec": 1.9,
+    "local_union_sec": 0,
+    "model_mcp_intersection_sec": 0.0,
+    "mcp_calls": 6,
+    "dispatch_gap_sec": 0.3,
+    "dispatch_gaps_nonzero": 6,
+    "dispatch_allowance_sec": 0.3,
+    "unexplained_sec": 6.733
+  },
+  "mcp_interval_sources": {
+    "hook": 6,
+    "hook_pre+stream": 0,
+    "stream": 0,
+    "hung": 0
+  },
+  "turns": [
+    {
+      "message_id": "msg_serial-queue_002",
+      "start": 6.61,
+      "end": 6.81,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_serial-queue_0_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_serial-queue_006",
+      "start": 7.37,
+      "end": 14.609,
+      "blocks": 4,
+      "tool_use_ids": [
+        "toolu_serial-queue_1_0",
+        "toolu_serial-queue_1_1",
+        "toolu_serial-queue_1_2"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_serial-queue_014",
+      "start": 15.869,
+      "end": 24.566,
+      "blocks": 3,
+      "tool_use_ids": [
+        "toolu_serial-queue_2_0",
+        "toolu_serial-queue_2_1"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_serial-queue_021",
+      "start": 24.826,
+      "end": 29.757,
+      "blocks": 1,
+      "tool_use_ids": [],
+      "streaming_overlap_sec": 0.0
+    }
+  ],
+  "coverage": 0.7656,
+  "coverage_adjusted": 0.7756,
+  "decomposable": true,
+  "eligible": true,
+  "ineligible_reasons": []
+}

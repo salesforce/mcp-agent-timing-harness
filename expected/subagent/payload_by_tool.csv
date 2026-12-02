@@ -1,0 +1,3 @@
+tool_name,calls,sum_out_bytes,p50_out_bytes,p95_out_bytes,max_out_bytes,sum_in_bytes,sum_tokens_proxy,max_tokens_proxy
+mcp__fake__payload,1,4096,4096,4096,4096,2,1024.0,1024.0
+mcp__fake__echo,1,64,64,64,64,2,16.0,16.0

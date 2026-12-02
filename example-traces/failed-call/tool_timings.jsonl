@@ -1,0 +1,8 @@
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_failed-call_0_0", "ts": 1700000005.477}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_failed-call_0_0", "ts": 1700000005.527}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__fail_tool", "tool_use_id": "toolu_failed-call_1_0", "ts": 1700000013.397}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__fail", "tool_use_id": "toolu_failed-call_1_1", "ts": 1700000013.397}
+{"in_bytes": null, "is_error": true, "out_bytes": 0, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__fail_tool", "tool_use_id": "toolu_failed-call_1_0", "ts": 1700000013.497}
+{"in_bytes": null, "is_error": true, "out_bytes": 0, "phase": "PostToolUseFailure", "session_id": "synthetic-session", "tool_name": "mcp__fake__fail", "tool_use_id": "toolu_failed-call_1_1", "ts": 1700000013.497}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_failed-call_2_0", "ts": 1700000021.165}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__echo", "tool_use_id": "toolu_failed-call_2_0", "ts": 1700000021.215}

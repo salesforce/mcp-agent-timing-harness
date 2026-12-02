@@ -1,0 +1,219 @@
+{
+  "run_dir": "failed-call",
+  "case": "synthetic-failed-call",
+  "model": "fake-model",
+  "client": "synthetic",
+  "mcp_server": "fake_mcp",
+  "claude_rc": 0,
+  "shell_e2e_sec": 28,
+  "result_duration_ms": 28000,
+  "result_duration_api_ms": 26726,
+  "num_turns_result": 4,
+  "num_turns_stream": 9,
+  "total_cost_usd": 0.0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "output_tokens_per_turn": 0.0,
+  "cost_per_goal_call": null,
+  "time_to_first_tool_ms": 5477.0,
+  "sessions_seen": [
+    "synthetic-session"
+  ],
+  "unpaired_post_events": 0,
+  "unpaired_pre_events": 0,
+  "unpaired_pre_detail": [],
+  "failure_events": 1,
+  "askuser_count": 0,
+  "tool_latency_ranked": [
+    {
+      "tool_name": "mcp__fake__echo",
+      "calls": 2,
+      "p50_ms": 50.0,
+      "p95_ms": 50.0,
+      "max_ms": 50.0,
+      "sum_ms": 100.0,
+      "errors": 0
+    },
+    {
+      "tool_name": "mcp__fake__fail_tool",
+      "calls": 1,
+      "p50_ms": 100.0,
+      "p95_ms": 100.0,
+      "max_ms": 100.0,
+      "sum_ms": 100.0,
+      "errors": 1
+    },
+    {
+      "tool_name": "mcp__fake__fail",
+      "calls": 1,
+      "p50_ms": 100.0,
+      "p95_ms": 100.0,
+      "max_ms": 100.0,
+      "sum_ms": 100.0,
+      "errors": 1
+    }
+  ],
+  "raw_latencies_ms": {
+    "mcp__fake__echo": [
+      49.99995231628418,
+      49.99995231628418
+    ],
+    "mcp__fake__fail_tool": [
+      99.99990463256836
+    ],
+    "mcp__fake__fail": [
+      99.99990463256836
+    ]
+  },
+  "retries_by_tool": {
+    "mcp__fake__echo": 0,
+    "mcp__fake__fail_tool": 0,
+    "mcp__fake__fail": 0
+  },
+  "preflight_checks": {
+    "hook_events_captured": true,
+    "post_all_paired": true,
+    "pre_all_paired": true,
+    "session_ids_consistent": true,
+    "unattended_no_askuser": true,
+    "result_envelope_present": true
+  },
+  "preflight_pass": true,
+  "task_checks": {
+    "no_failure_marker": true,
+    "reached_final_step": true,
+    "goal_count_met": true
+  },
+  "task_complete": true,
+  "task_signals": {
+    "reached_final_step": true,
+    "goal_count": null,
+    "goal_attempts": null,
+    "expected_goal_count": null,
+    "failure_marker": false
+  },
+  "stage_breakdown": {
+    "Other": {
+      "tools": [
+        "echo",
+        "fail",
+        "fail_tool"
+      ],
+      "calls": 4,
+      "total_ms": 300.0,
+      "pct_of_e2e": 1.1
+    }
+  },
+  "reasoning_excerpts": [
+    {
+      "stage": "Other",
+      "tool": "echo",
+      "excerpt": "step 0",
+      "ts": "2023-11-14T22:13:25.427Z"
+    },
+    {
+      "stage": "Other",
+      "tool": "fail_tool",
+      "excerpt": "step 1",
+      "ts": "2023-11-14T22:13:33.347Z"
+    },
+    {
+      "stage": "Other",
+      "tool": "echo",
+      "excerpt": "step 2",
+      "ts": "2023-11-14T22:13:41.115Z"
+    }
+  ],
+  "payload_by_tool": [
+    {
+      "tool_name": "mcp__fake__echo",
+      "calls": 2,
+      "sum_out_bytes": 128,
+      "p50_out_bytes": 64.0,
+      "p95_out_bytes": 64.0,
+      "max_out_bytes": 64,
+      "sum_in_bytes": 4,
+      "sum_tokens_proxy": 32.0,
+      "max_tokens_proxy": 16.0
+    },
+    {
+      "tool_name": "mcp__fake__fail_tool",
+      "calls": 1,
+      "sum_out_bytes": 0,
+      "p50_out_bytes": 0,
+      "p95_out_bytes": 0,
+      "max_out_bytes": 0,
+      "sum_in_bytes": 2,
+      "sum_tokens_proxy": 0.0,
+      "max_tokens_proxy": 0.0
+    },
+    {
+      "tool_name": "mcp__fake__fail",
+      "calls": 1,
+      "sum_out_bytes": 0,
+      "p50_out_bytes": 0,
+      "p95_out_bytes": 0,
+      "max_out_bytes": 0,
+      "sum_in_bytes": 2,
+      "sum_tokens_proxy": 0.0,
+      "max_tokens_proxy": 0.0
+    }
+  ],
+  "payload_by_stage": {
+    "Other": {
+      "tools": [
+        "echo",
+        "fail",
+        "fail_tool"
+      ],
+      "calls": 4,
+      "sum_out_bytes": 128,
+      "max_out_bytes": 64,
+      "sum_tokens_proxy": 32.0
+    }
+  },
+  "step_timeline": {
+    "stages": [
+      {
+        "label": "Other (retry)",
+        "start_ts": 1700000000,
+        "end_ts": 1700000028,
+        "duration_sec": 28,
+        "duration_human": "~28s",
+        "pct_of_e2e": 100.0,
+        "calls": 5,
+        "tools": [
+          "Read",
+          "echo",
+          "fail",
+          "fail_tool"
+        ],
+        "is_rework": true,
+        "occurrence_index": 1
+      }
+    ],
+    "substeps": [
+      {
+        "label": "Other (retry)",
+        "start_ts": 1700000000,
+        "end_ts": 1700000028,
+        "duration_sec": 28,
+        "duration_human": "~28s",
+        "pct_of_e2e": 100.0,
+        "calls": 5,
+        "tools": [
+          "Read",
+          "echo",
+          "fail",
+          "fail_tool"
+        ],
+        "is_rework": true,
+        "occurrence_index": 1
+      }
+    ]
+  }
+}

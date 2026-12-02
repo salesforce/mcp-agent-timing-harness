@@ -1,0 +1,219 @@
+{
+  "run_dir": "concurrent",
+  "case": "synthetic-concurrent",
+  "model": "fake-model",
+  "client": "synthetic",
+  "mcp_server": "fake_mcp",
+  "claude_rc": 0,
+  "shell_e2e_sec": 28,
+  "result_duration_ms": 28000,
+  "result_duration_api_ms": 26479,
+  "num_turns_result": 4,
+  "num_turns_stream": 10,
+  "total_cost_usd": 0.0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "output_tokens_per_turn": 0.0,
+  "cost_per_goal_call": null,
+  "time_to_first_tool_ms": 6948.0,
+  "sessions_seen": [
+    "synthetic-session"
+  ],
+  "unpaired_post_events": 0,
+  "unpaired_pre_events": 0,
+  "unpaired_pre_detail": [],
+  "failure_events": 1,
+  "askuser_count": 0,
+  "tool_latency_ranked": [
+    {
+      "tool_name": "mcp__fake__slow",
+      "calls": 4,
+      "p50_ms": 400.0,
+      "p95_ms": 485.0,
+      "max_ms": 500.0,
+      "sum_ms": 1700.0,
+      "errors": 0
+    },
+    {
+      "tool_name": "mcp__fake__blob",
+      "calls": 1,
+      "p50_ms": 100.0,
+      "p95_ms": 100.0,
+      "max_ms": 100.0,
+      "sum_ms": 100.0,
+      "errors": 0
+    },
+    {
+      "tool_name": "mcp__fake__fail",
+      "calls": 1,
+      "p50_ms": 100.0,
+      "p95_ms": 100.0,
+      "max_ms": 100.0,
+      "sum_ms": 100.0,
+      "errors": 1
+    }
+  ],
+  "raw_latencies_ms": {
+    "mcp__fake__slow": [
+      400.00009536743164,
+      400.00009536743164,
+      400.00009536743164,
+      500.0
+    ],
+    "mcp__fake__blob": [
+      100.00014305114746
+    ],
+    "mcp__fake__fail": [
+      100.00014305114746
+    ]
+  },
+  "retries_by_tool": {
+    "mcp__fake__slow": 0,
+    "mcp__fake__blob": 0,
+    "mcp__fake__fail": 0
+  },
+  "preflight_checks": {
+    "hook_events_captured": true,
+    "post_all_paired": true,
+    "pre_all_paired": true,
+    "session_ids_consistent": true,
+    "unattended_no_askuser": true,
+    "result_envelope_present": true
+  },
+  "preflight_pass": true,
+  "task_checks": {
+    "no_failure_marker": true,
+    "reached_final_step": true,
+    "goal_count_met": true
+  },
+  "task_complete": true,
+  "task_signals": {
+    "reached_final_step": true,
+    "goal_count": null,
+    "goal_attempts": null,
+    "expected_goal_count": null,
+    "failure_marker": false
+  },
+  "stage_breakdown": {
+    "Other": {
+      "tools": [
+        "blob",
+        "fail",
+        "slow"
+      ],
+      "calls": 6,
+      "total_ms": 1900.0,
+      "pct_of_e2e": 6.8
+    }
+  },
+  "reasoning_excerpts": [
+    {
+      "stage": "Other",
+      "tool": "slow",
+      "excerpt": "step 0",
+      "ts": "2023-11-14T22:13:26.898Z"
+    },
+    {
+      "stage": "Other",
+      "tool": "slow",
+      "excerpt": "step 1",
+      "ts": "2023-11-14T22:13:35.088Z"
+    },
+    {
+      "stage": "Other",
+      "tool": "blob",
+      "excerpt": "step 2",
+      "ts": "2023-11-14T22:13:43.214Z"
+    }
+  ],
+  "payload_by_tool": [
+    {
+      "tool_name": "mcp__fake__blob",
+      "calls": 1,
+      "sum_out_bytes": 30000,
+      "p50_out_bytes": 30000,
+      "p95_out_bytes": 30000,
+      "max_out_bytes": 30000,
+      "sum_in_bytes": 16,
+      "sum_tokens_proxy": 7500.0,
+      "max_tokens_proxy": 7500.0
+    },
+    {
+      "tool_name": "mcp__fake__slow",
+      "calls": 4,
+      "sum_out_bytes": 256,
+      "p50_out_bytes": 64.0,
+      "p95_out_bytes": 64.0,
+      "max_out_bytes": 64,
+      "sum_in_bytes": 76,
+      "sum_tokens_proxy": 64.0,
+      "max_tokens_proxy": 16.0
+    },
+    {
+      "tool_name": "mcp__fake__fail",
+      "calls": 1,
+      "sum_out_bytes": 0,
+      "p50_out_bytes": 0,
+      "p95_out_bytes": 0,
+      "max_out_bytes": 0,
+      "sum_in_bytes": 2,
+      "sum_tokens_proxy": 0.0,
+      "max_tokens_proxy": 0.0
+    }
+  ],
+  "payload_by_stage": {
+    "Other": {
+      "tools": [
+        "blob",
+        "fail",
+        "slow"
+      ],
+      "calls": 6,
+      "sum_out_bytes": 30256,
+      "max_out_bytes": 30000,
+      "sum_tokens_proxy": 7564.0
+    }
+  },
+  "step_timeline": {
+    "stages": [
+      {
+        "label": "Other (retry)",
+        "start_ts": 1700000000,
+        "end_ts": 1700000028,
+        "duration_sec": 28,
+        "duration_human": "~28s",
+        "pct_of_e2e": 100.0,
+        "calls": 6,
+        "tools": [
+          "blob",
+          "fail",
+          "slow"
+        ],
+        "is_rework": true,
+        "occurrence_index": 1
+      }
+    ],
+    "substeps": [
+      {
+        "label": "Other (retry)",
+        "start_ts": 1700000000,
+        "end_ts": 1700000028,
+        "duration_sec": 28,
+        "duration_human": "~28s",
+        "pct_of_e2e": 100.0,
+        "calls": 6,
+        "tools": [
+          "blob",
+          "fail",
+          "slow"
+        ],
+        "is_rework": true,
+        "occurrence_index": 1
+      }
+    ]
+  }
+}

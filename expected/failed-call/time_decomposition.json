@@ -1,0 +1,105 @@
+{
+  "run": "failed-call",
+  "status": "ok",
+  "skip_reason": null,
+  "flags": {
+    "subagent_present": false,
+    "subagent_events": 0,
+    "unpaired_pre": 0,
+    "unpaired_post": 0,
+    "failed_or_hung_mcp": 0,
+    "hung_mcp": 0,
+    "local_unpaired": 0,
+    "is_error_results": 2,
+    "is_error_harness_induced": 0,
+    "is_error_server": 2,
+    "is_error_local_other": 0,
+    "low_coverage": false,
+    "client_version": "0.0.0-synthetic",
+    "model_id": "fake-model",
+    "terminal_reason": "completed"
+  },
+  "e2e_sec": 28.0,
+  "buckets_sec": {
+    "model_only": 21.499,
+    "concurrent": 0.0,
+    "mcp_only": 0.2,
+    "local_only": 0.05,
+    "unattributed": 6.251
+  },
+  "buckets_pct": {
+    "model_only": 76.78,
+    "concurrent": 0.0,
+    "mcp_only": 0.71,
+    "local_only": 0.18,
+    "unattributed": 22.32
+  },
+  "bucket_sum_sec": 28.0,
+  "work": {
+    "duration_api_sec": 26.726,
+    "model_union_sec": 21.499,
+    "startup_sec": 5.227,
+    "mcp_sum_sec": 0.3,
+    "mcp_union_sec": 0.2,
+    "local_union_sec": 0.1,
+    "model_mcp_intersection_sec": 0.0,
+    "mcp_calls": 4,
+    "dispatch_gap_sec": 0.1,
+    "dispatch_gaps_nonzero": 2,
+    "dispatch_allowance_sec": 0.1,
+    "unexplained_sec": 6.151
+  },
+  "mcp_interval_sources": {
+    "hook": 4,
+    "hook_pre+stream": 0,
+    "stream": 0,
+    "hung": 0
+  },
+  "turns": [
+    {
+      "message_id": "msg_failed-call_002",
+      "start": 5.227,
+      "end": 5.427,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_failed-call_0_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_failed-call_006",
+      "start": 5.537,
+      "end": 13.347,
+      "blocks": 4,
+      "tool_use_ids": [
+        "toolu_failed-call_1_0",
+        "toolu_failed-call_1_1",
+        "toolu_failed-call_1_2"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_failed-call_014",
+      "start": 13.507,
+      "end": 21.115,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_failed-call_2_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_failed-call_019",
+      "start": 21.225,
+      "end": 27.106,
+      "blocks": 1,
+      "tool_use_ids": [],
+      "streaming_overlap_sec": 0.0
+    }
+  ],
+  "coverage": 0.7768,
+  "coverage_adjusted": 0.7803,
+  "decomposable": true,
+  "eligible": true,
+  "ineligible_reasons": []
+}

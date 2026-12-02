@@ -1,0 +1,12 @@
+{"in_bytes": 19, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_0_0", "ts": 1700000006.86}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_0_0", "ts": 1700000007.36}
+{"in_bytes": 19, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_1_0", "ts": 1700000014.659}
+{"in_bytes": 19, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_1_1", "ts": 1700000014.659}
+{"in_bytes": 19, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_1_2", "ts": 1700000014.659}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_1_0", "ts": 1700000015.059}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_1_1", "ts": 1700000015.459}
+{"in_bytes": null, "is_error": null, "out_bytes": 64, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__slow", "tool_use_id": "toolu_serial-queue_1_2", "ts": 1700000015.859}
+{"in_bytes": 16, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__blob", "tool_use_id": "toolu_serial-queue_2_0", "ts": 1700000024.616}
+{"in_bytes": 2, "is_error": null, "out_bytes": null, "phase": "PreToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__fail", "tool_use_id": "toolu_serial-queue_2_1", "ts": 1700000024.616}
+{"in_bytes": null, "is_error": null, "out_bytes": 30000, "phase": "PostToolUse", "session_id": "synthetic-session", "tool_name": "mcp__fake__blob", "tool_use_id": "toolu_serial-queue_2_0", "ts": 1700000024.716}
+{"in_bytes": null, "is_error": true, "out_bytes": 0, "phase": "PostToolUseFailure", "session_id": "synthetic-session", "tool_name": "mcp__fake__fail", "tool_use_id": "toolu_serial-queue_2_1", "ts": 1700000024.816}

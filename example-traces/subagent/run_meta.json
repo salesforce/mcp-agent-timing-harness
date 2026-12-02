@@ -1,0 +1,10 @@
+{
+  "case": "synthetic-subagent",
+  "claude_rc": 0,
+  "client": "synthetic",
+  "mcp_server": "fake_mcp",
+  "model": "fake-model",
+  "shell_e2e_sec": 31,
+  "stamp": "20231114-221320",
+  "start_epoch": 1700000000
+}

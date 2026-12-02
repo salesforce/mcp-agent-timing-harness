@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "mcp-agent-timing-harness"
+abstract: >-
+  Reference implementation of a method for timing MCP-based agent workflows: hook-level
+  per-tool timestamps, wall-clock attribution into non-overlapping buckets, and a guard
+  that refuses comparisons across mismatched environments.
+type: software
+authors:
+  - family-names: "Ramachandran"
+    given-names: "Vaitheeshwar"
+    affiliation: "Salesforce, Inc."
+repository-code: "https://github.com/salesforce/mcp-agent-timing-harness"
+license: Apache-2.0

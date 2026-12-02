@@ -1,0 +1,105 @@
+{
+  "run": "hung-call",
+  "status": "ok",
+  "skip_reason": null,
+  "flags": {
+    "subagent_present": false,
+    "subagent_events": 0,
+    "unpaired_pre": 1,
+    "unpaired_post": 0,
+    "failed_or_hung_mcp": 2,
+    "hung_mcp": 1,
+    "local_unpaired": 0,
+    "is_error_results": 1,
+    "is_error_harness_induced": 0,
+    "is_error_server": 1,
+    "is_error_local_other": 0,
+    "low_coverage": false,
+    "client_version": "0.0.0-synthetic",
+    "model_id": "fake-model",
+    "terminal_reason": "completed"
+  },
+  "e2e_sec": 148.0,
+  "buckets_sec": {
+    "model_only": 21.376,
+    "concurrent": 0.0,
+    "mcp_only": 120.1,
+    "local_only": 0.0,
+    "unattributed": 6.524
+  },
+  "buckets_pct": {
+    "model_only": 14.44,
+    "concurrent": 0.0,
+    "mcp_only": 81.15,
+    "local_only": 0.0,
+    "unattributed": 4.41
+  },
+  "bucket_sum_sec": 148.0,
+  "work": {
+    "duration_api_sec": 27.212,
+    "model_union_sec": 21.376,
+    "startup_sec": 5.836,
+    "mcp_sum_sec": 120.1,
+    "mcp_union_sec": 120.1,
+    "local_union_sec": 0,
+    "model_mcp_intersection_sec": 0.0,
+    "mcp_calls": 3,
+    "dispatch_gap_sec": 0.15,
+    "dispatch_gaps_nonzero": 3,
+    "dispatch_allowance_sec": 0.15,
+    "unexplained_sec": 6.374
+  },
+  "mcp_interval_sources": {
+    "hook": 2,
+    "hook_pre+stream": 1,
+    "stream": 0,
+    "hung": 0
+  },
+  "turns": [
+    {
+      "message_id": "msg_hung-call_002",
+      "start": 5.836,
+      "end": 6.036,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_hung-call_0_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_hung-call_006",
+      "start": 6.146,
+      "end": 13.887,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_hung-call_1_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_hung-call_010",
+      "start": 133.937,
+      "end": 141.673,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_hung-call_2_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_hung-call_015",
+      "start": 141.783,
+      "end": 147.482,
+      "blocks": 1,
+      "tool_use_ids": [],
+      "streaming_overlap_sec": 0.0
+    }
+  ],
+  "coverage": 0.9559,
+  "coverage_adjusted": 0.9569,
+  "decomposable": true,
+  "eligible": false,
+  "ineligible_reasons": [
+    "hung_mcp_call"
+  ]
+}

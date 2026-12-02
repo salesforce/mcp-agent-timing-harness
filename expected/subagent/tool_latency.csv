@@ -1,0 +1,3 @@
+tool_name,calls,p50_ms,p95_ms,max_ms,sum_ms,errors,retries
+mcp__fake__payload,1,100.0,100.0,100.0,100.0,0,0
+mcp__fake__echo,1,50.0,50.0,50.0,50.0,0,0

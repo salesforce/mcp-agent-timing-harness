@@ -1,0 +1,106 @@
+{
+  "run": "concurrent",
+  "status": "ok",
+  "skip_reason": null,
+  "flags": {
+    "subagent_present": false,
+    "subagent_events": 0,
+    "unpaired_pre": 0,
+    "unpaired_post": 0,
+    "failed_or_hung_mcp": 0,
+    "hung_mcp": 0,
+    "local_unpaired": 0,
+    "is_error_results": 1,
+    "is_error_harness_induced": 0,
+    "is_error_server": 1,
+    "is_error_local_other": 0,
+    "low_coverage": false,
+    "client_version": "0.0.0-synthetic",
+    "model_id": "fake-model",
+    "terminal_reason": "completed"
+  },
+  "e2e_sec": 28.0,
+  "buckets_sec": {
+    "model_only": 19.781,
+    "concurrent": 0.0,
+    "mcp_only": 1.0,
+    "local_only": 0.0,
+    "unattributed": 7.219
+  },
+  "buckets_pct": {
+    "model_only": 70.65,
+    "concurrent": 0.0,
+    "mcp_only": 3.57,
+    "local_only": 0.0,
+    "unattributed": 25.78
+  },
+  "bucket_sum_sec": 28.0,
+  "work": {
+    "duration_api_sec": 26.479,
+    "model_union_sec": 19.781,
+    "startup_sec": 6.698,
+    "mcp_sum_sec": 1.9,
+    "mcp_union_sec": 1.0,
+    "local_union_sec": 0,
+    "model_mcp_intersection_sec": 0.0,
+    "mcp_calls": 6,
+    "dispatch_gap_sec": 0.3,
+    "dispatch_gaps_nonzero": 6,
+    "dispatch_allowance_sec": 0.3,
+    "unexplained_sec": 6.919
+  },
+  "mcp_interval_sources": {
+    "hook": 6,
+    "hook_pre+stream": 0,
+    "stream": 0,
+    "hung": 0
+  },
+  "turns": [
+    {
+      "message_id": "msg_concurrent_002",
+      "start": 6.698,
+      "end": 6.898,
+      "blocks": 2,
+      "tool_use_ids": [
+        "toolu_concurrent_0_0"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_concurrent_006",
+      "start": 7.458,
+      "end": 15.088,
+      "blocks": 4,
+      "tool_use_ids": [
+        "toolu_concurrent_1_0",
+        "toolu_concurrent_1_1",
+        "toolu_concurrent_1_2"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_concurrent_014",
+      "start": 15.548,
+      "end": 23.214,
+      "blocks": 3,
+      "tool_use_ids": [
+        "toolu_concurrent_2_0",
+        "toolu_concurrent_2_1"
+      ],
+      "streaming_overlap_sec": 0.0
+    },
+    {
+      "message_id": "msg_concurrent_021",
+      "start": 23.374,
+      "end": 27.659,
+      "blocks": 1,
+      "tool_use_ids": [],
+      "streaming_overlap_sec": 0.0
+    }
+  ],
+  "coverage": 0.7422,
+  "coverage_adjusted": 0.7529,
+  "decomposable": true,
+  "eligible": true,
+  "ineligible_reasons": []
+}

@@ -1,0 +1,4 @@
+tool_name,calls,sum_out_bytes,p50_out_bytes,p95_out_bytes,max_out_bytes,sum_in_bytes,sum_tokens_proxy,max_tokens_proxy
+mcp__fake__echo,2,128,64.0,64.0,64,4,32.0,16.0
+mcp__fake__fail_tool,1,0,0,0,0,2,0.0,0.0
+mcp__fake__fail,1,0,0,0,0,2,0.0,0.0

@@ -1,0 +1,5 @@
+concurrent                                     E2E=    28 model=    20 conc=    0 mcp=    1 loc=    0 unattr=    7 sum=    28 | api=   26 mcpS=   2 mcpU=   1 M∩T=   0 | -
+failed-call                                    E2E=    28 model=    21 conc=    0 mcp=    0 loc=    0 unattr=    6 sum=    28 | api=   27 mcpS=   0 mcpU=   0 M∩T=   0 | -
+hung-call                                      E2E=   148 model=    21 conc=    0 mcp=  120 loc=    0 unattr=    7 sum=   148 | api=   27 mcpS= 120 mcpU= 120 M∩T=   0 | hung_mcp_call unpaired_pre=1
+serial-queue                                   E2E=    30 model=    21 conc=    0 mcp=    2 loc=    0 unattr=    7 sum=    30 | api=   28 mcpS=   3 mcpU=   2 M∩T=   0 | -
+subagent                                       E2E=    31 model=    18 conc=    0 mcp=    0 loc=    4 unattr=    9 sum=    31 | api=   26 mcpS=   0 mcpU=   0 M∩T=   0 | subagent_present

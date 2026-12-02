@@ -1,0 +1,4 @@
+tool_name,calls,p50_ms,p95_ms,max_ms,sum_ms,errors,retries
+mcp__fake__slow,4,400.0,485.0,500.0,1700.0,0,0
+mcp__fake__blob,1,100.0,100.0,100.0,100.0,0,0
+mcp__fake__fail,1,100.0,100.0,100.0,100.0,1,0
